@@ -284,6 +284,16 @@
     .price-card.featured h3 { padding-right: 130px; }
     .price { margin: 8px 0 20px; font-family: "Unbounded", sans-serif; font-size: clamp(30px, 3vw, 40px); line-height: 1; }
     .price small { display: inline-block; color: var(--muted); font-family: "Manrope", sans-serif; font-size: 13px; font-weight: 700; white-space: nowrap; }
+    .price-outcome {
+      margin: 0 0 20px;
+      padding: 12px 14px;
+      border-inline-start: 3px solid var(--peach);
+      border-radius: 12px;
+      background: rgba(239, 208, 168, .09);
+      line-height: 1.45;
+    }
+    .price-outcome span { display: block; margin-bottom: 4px; color: var(--muted); font-size: 12px; }
+    .price-outcome strong { color: var(--ink); font-weight: 800; }
     .price-list { display: grid; gap: 11px; margin: 0 0 26px; padding: 0; color: #ddd4e8; list-style: none; }
     .price-list li { display: flex; gap: 10px; }
     .price-list li::before { content: "✓"; color: var(--peach); font-weight: 900; }
@@ -689,10 +699,10 @@
             <p class="price-kicker">Точка старта</p>
             <h3>Разбор карточки</h3>
             <div class="price">Бесплатно</div>
+            <p class="price-outcome"><span>Вы получите</span><strong>3 рекомендации по улучшению вашей карточки</strong></p>
             <ul class="price-list">
               <li>экспресс-анализ обложки и структуры</li>
               <li>оценка читаемости и визуала</li>
-              <li>3 приоритетных рекомендации</li>
             </ul>
             <a class="btn" href="tg://resolve?domain=anjelina_k">Отправить карточку на разбор</a>
           </article>
@@ -700,9 +710,9 @@
             <p class="price-kicker">Для небольшой задачи</p>
             <h3>Старт</h3>
             <div class="price">3 500 ₽ <small>за 3 слайда</small></div>
+            <p class="price-outcome"><span>Вы получите</span><strong>Готовую обложку и 2 слайда с инфографикой</strong></p>
             <ul class="price-list">
               <li>анализ товара и конкурентов</li>
-              <li>обложка и 2 инфослайда</li>
               <li>тексты для инфографики</li>
               <li>2 круга согласованных правок</li>
             </ul>
@@ -712,10 +722,10 @@
             <p class="price-kicker">Полное оформление</p>
             <h3>Карточка под ключ</h3>
             <div class="price">от 6 900 ₽ <small>за 7 слайдов</small></div>
+            <p class="price-outcome"><span>Вы получите</span><strong>Обложку и 6 инфослайдов, готовых для одной площадки</strong></p>
             <ul class="price-list">
               <li>анализ товара и конкурентов</li>
               <li>структура слайдов, УТП и оффер</li>
-              <li>обложка и 6 инфослайдов</li>
               <li>изображения товара, тексты для слайдов и инфографика</li>
               <li>2 круга согласованных правок</li>
             </ul>
